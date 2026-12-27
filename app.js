@@ -71,3 +71,7 @@ async function about(){
 }
 if($('list'))projects();
 if($('avatar'))about();
+for(const b of document.querySelectorAll('#tabs button'))b.onclick=()=>{
+  $('player').src='https://www.youtube.com/embed/videoseries?list='+b.dataset.list;
+  for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);
+};
